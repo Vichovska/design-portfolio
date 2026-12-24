@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Victoria Lopez Vazquez | Selected Creative Practice</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+    --background: #F5F3EE;
+    --text: #222222;
+    --muted: #77746F;
+    --line: #D8D5CF;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 32px 6%;
+    border-bottom: 1px solid var(--line);
+}
+
+.logo {
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+nav a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    color: var(--muted);
+}
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 90px 10%;
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(60px, 9vw, 140px);
+    font-weight: 400;
+    line-height: 0.95;
+    letter-spacing: -3px;
+}
+
+.subtitle {
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-top: 35px;
+}
+
+.introduction {
+    max-width: 650px;
+    font-size: 16px;
+    margin-top: 35px;
+    color: var(--muted);
+}
+
+.section {
+    padding: 80px 10%;
+    border-top: 1px solid var(--line);
+}
+
+.section-title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 56px;
+    font-weight: 400;
+    margin-bottom: 40px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.card {
+    min-height: 260px;
+    padding: 35px;
+    border: 1px solid var(--line);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    transition: background 0.3s ease;
+}
+
+.card:hover {
+    background: #EAE7E0;
+}
+
+.number {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: var(--muted);
+}
+
+.card h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 42px;
+    font-weight: 400;
+}
+
+.card p {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.philosophy {
+    max-width: 800px;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(28px, 4vw, 48px);
+    line-height: 1.3;
+}
+
+footer {
+    border-top: 1px solid var(--line);
+    padding: 35px 6%;
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 65vh;
+        padding: 60px 7%;
+    }
+
+    h1 {
+        letter-spacing: -1px;
+    }
+
+    .section {
+        padding: 50px 7%;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 44px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">Victoria Lopez Vazquez</div>
+
+    <nav>
+        <a href="#work">Work</a>
+        <a href="#philosophy">Philosophy</a>
+        <a href="#about">About</a>
+    </nav>
+
+</header>
+
+<main>
+
+    <section class="hero">
+
+        <div class="eyebrow">
+            Selected Creative Practice
+        </div>
+
+        <h1>
+            Victoria<br>
+            Lopez Vazquez
+        </h1>
+
+        <div class="subtitle">
+            Fashion / Footwear / Architecture / Research
+        </div>
+
+        <p class="introduction">
+            A multidisciplinary design practice exploring the
+            intersections of form, materiality, function and
+            innovation across the body, objects and the built
+            environment.
+        </p>
+
+    </section>
+
+    <section class="section" id="work">
+
+        <div class="eyebrow">01 — Portfolio</div>
+
+        <h2 class="section-title">Selected Work</h2>
+
+        <div class="grid">
+
+            <article class="card">
+                <span class="number">01</span>
+                <h3>Fashion Design</h3>
+                <p>Collections, textiles and material experimentation.</p>
+            </article>
+
+            <article class="card">
+                <span class="number">02</span>
+                <h3>Footwear</h3>
+                <p>Structure, movement and object design.</p>
+            </article>
+
+            <article class="card">
+                <span class="number">03</span>
+                <h3>Architecture</h3>
+                <p>Spatial design, landscape and the built environment.</p>
+            </article>
+
+            <article class="card">
+                <span class="number">04</span>
+                <h3>Research</h3>
+                <p>Design, technology and the future of luxury.</p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <section class="section" id="philosophy">
+
+        <div class="eyebrow">02 — Design Philosophy</div>
+
+        <p class="philosophy">
+            Form. Materiality. Function. Innovation.
+            <br><br>
+            Exploring design across disciplines, scales and
+            material expressions.
+        </p>
+
+    </section>
+
+    <section class="section" id="about">
+
+        <div class="eyebrow">03 — About</div>
+
+        <h2 class="section-title">Across Disciplines</h2>
+
+        <p class="introduction">
+            With a background in architecture, fashion design
+            and luxury brand management, my creative practice
+            brings together spatial thinking, material
+            experimentation and interdisciplinary research.
+        </p>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <span>© 2026 Victoria Lopez Vazquez</span>
+
+    <span>Selected Creative Practice</span>
+
+</footer>
+
+</body>
+</html>
