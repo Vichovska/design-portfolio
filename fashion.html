@@ -1,1 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>Fashion Design | Victoria Lopez Vazquez</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+    --background: #0D0D0D;
+    --text: #F5F2EB;
+    --muted: #B8B5AF;
+    --line: #333333;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 32px 6%;
+    border-bottom: 1px solid var(--line);
+}
+
+.logo {
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+nav a {
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    color: var(--muted);
+}
+
+.hero {
+    padding: 100px 10%;
+    border-bottom: 1px solid var(--line);
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 30px;
+}
+
+h1, h2, h3 {
+    font-family: 'Bodoni Moda', Georgia, serif;
+    font-weight: 400;
+}
+
+h1 {
+    font-size: clamp(60px, 9vw, 140px);
+    line-height: 1.1;
+    margin-bottom: 35px;
+}
+
+.hero p {
+    max-width: 720px;
+    font-size: 17px;
+    color: var(--muted);
+}
+
+.collections {
+    padding: 100px 10%;
+}
+
+h2 {
+    font-size: clamp(40px, 5vw, 65px);
+    margin-bottom: 60px;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 70px 30px;
+}
+
+.project-image {
+    aspect-ratio: 4 / 3;
+    background: #161616;
+    border: 1px solid var(--line);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.project-image span {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: var(--muted);
+    text-transform: uppercase;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.project-info {
+    padding-top: 24px;
+}
+
+.project-number {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: var(--muted);
+    margin-bottom: 12px;
+}
+
+h3 {
+    font-size: clamp(30px, 3vw, 42px);
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.project-info p {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+footer {
+    padding: 40px 10%;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 24px 6%;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .hero {
+        padding: 70px 6%;
+    }
+
+    .collections {
+        padding: 70px 6%;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <a class="logo" href="index.html">
+        Victoria Lopez Vazquez
+    </a>
+
+    <nav>
+        <a href="index.html">← Back to Portfolio</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero">
+
+    <div class="eyebrow">
+        01 — Selected Creative Practice
+    </div>
+
+    <h1>Fashion Design</h1>
+
+    <p>
+        An exploration of the relationship between the body,
+        architectural form and material expression through
+        garment construction, textile experimentation and
+        conceptual collection development.
+    </p>
+
+</section>
+
+<section class="collections">
+
+    <div class="eyebrow">Portfolio — 01</div>
+
+    <h2>Selected Collections</h2>
+
+    <div class="project-grid">
+
+        <article class="project">
+
+            <div class="project-image">
+                <span>Collection Image</span>
+            </div>
+
+            <div class="project-info">
+                <div class="project-number">01 — Womenswear</div>
+                <h3>Charles Rennie Mackintosh</h3>
+                <p>Graduate Collection · Material Experimentation</p>
+            </div>
+
+        </article>
+
+        <article class="project">
+
+            <div class="project-image">
+                <span>Collection Image</span>
+            </div>
+
+            <div class="project-info">
+                <div class="project-number">02 — Sportswear</div>
+                <h3>Geometric Light</h3>
+                <p>Adidas Apparel Academy · Finalist · SS18</p>
+            </div>
+
+        </article>
+
+        <article class="project">
+
+            <div class="project-image">
+                <span>Collection Image</span>
+            </div>
+
+            <div class="project-info">
+                <div class="project-number">03 — Womenswear</div>
+                <h3>Esprit Loves Parsons</h3>
+                <p>Design Competition · Finalist</p>
+            </div>
+
+        </article>
+
+        <article class="project">
+
+            <div class="project-image">
+                <span>Collection Image</span>
+            </div>
+
+            <div class="project-info">
+                <div class="project-number">04 — Menswear</div>
+                <h3>Menswear Collection</h3>
+                <p>Texture · Materiality · Silhouette</p>
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    Victoria Lopez Vazquez — Selected Creative Practice
+</footer>
+
+</body>
+</html>
