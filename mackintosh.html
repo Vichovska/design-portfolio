@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mackintosh | Victoria Lopez Vazquez</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <style>
+
+        :root {
+            --background: #0D0D0D;
+            --text: #F5F2EB;
+            --muted: #B8B5AF;
+            --line: #333333;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--background);
+            color: var(--text);
+            font-family: 'Inter', sans-serif;
+            font-weight: 300;
+            line-height: 1.8;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 30px 8%;
+            border-bottom: 1px solid var(--line);
+            gap: 24px;
+        }
+
+        .brand {
+            font-family: 'Bodoni Moda', serif;
+            font-size: 24px;
+        }
+
+        nav {
+            display: flex;
+            gap: 28px;
+            font-size: 13px;
+        }
+
+        nav a:hover {
+            color: var(--muted);
+        }
+
+        main {
+            max-width: 1600px;
+            margin: auto;
+            padding: 70px 8%;
+        }
+
+        .eyebrow {
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--muted);
+        }
+
+        h1, h2, h3 {
+            font-family: 'Bodoni Moda', serif;
+            font-weight: 400;
+            line-height: 1.15;
+        }
+
+        h1 {
+            font-size: clamp(60px, 9vw, 130px);
+            margin: 20px 0;
+        }
+
+        h2 {
+            font-size: clamp(36px, 5vw, 60px);
+            margin: 20px 0 30px;
+        }
+
+        p {
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            margin-bottom: 45px;
+        }
+
+        .hero-image {
+            width: 100%;
+            max-height: 850px;
+            object-fit: contain;
+            display: block;
+            border: 1px solid var(--line);
+        }
+
+        .caption {
+            font-size: 11px;
+            letter-spacing: 1px;
+            margin-top: 12px;
+        }
+
+        .project-meta {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            padding: 40px 0;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .meta-label {
+            font-size: 10px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--muted);
+        }
+
+        .meta-value {
+            font-size: 15px;
+            margin-top: 8px;
+        }
+
+        .project-section {
+            padding: 80px 0;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .section-text {
+            max-width: 760px;
+        }
+
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .image-grid img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .project-navigation {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            padding-top: 50px;
+            font-size: 13px;
+        }
+
+        footer {
+            border-top: 1px solid var(--line);
+            padding: 30px 8%;
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+        @media (max-width: 768px) {
+
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            main {
+                padding: 45px 6%;
+            }
+
+            .project-meta,
+            .image-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .project-section {
+                padding: 50px 0;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <a class="brand" href="index.html">
+            Victoria Lopez Vazquez
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="fashion.html">Fashion Design</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- PROJECT HERO -->
+
+        <section>
+
+            <div class="eyebrow">
+                01 — Womenswear
+            </div>
+
+            <h1>Mackintosh</h1>
+
+            <p class="subtitle">
+                Architecture translated into fashion
+            </p>
+
+            <img class="hero-image"
+                 src="assets/fashion/mackintosh/cover.webp"
+                 alt="Mackintosh graduate collection garment photography">
+
+            <p class="caption">
+                Original collection photography
+            </p>
+
+        </section>
+
+        <!-- PROJECT INFORMATION -->
+
+        <div class="project-meta">
+
+            <div>
+                <div class="meta-label">Discipline</div>
+                <div class="meta-value">Womenswear</div>
+            </div>
+
+            <div>
+                <div class="meta-label">Institution</div>
+                <div class="meta-value">Parsons School of Design</div>
+            </div>
+
+            <div>
+                <div class="meta-label">Recognition</div>
+                <div class="meta-value">Esprit Loves Parsons — Finalist</div>
+            </div>
+
+        </div>
+
+        <!-- PROJECT OVERVIEW -->
+
+        <section class="project-section">
+
+            <div class="eyebrow">01 — Project Overview</div>
+
+            <h2>Between Architecture and Fashion</h2>
+
+            <div class="section-text">
+
+                <p>
+                    A graduate womenswear collection inspired by
+                    the work of Scottish architect and designer
+                    Charles Rennie Mackintosh.
+                </p>
+
+                <p>
+                    The collection explores the translation of
+                    architectural geometry, furniture design and
+                    decorative motifs into garment silhouettes,
+                    surface design and textile development.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- CONCEPT AND RESEARCH -->
+        <!-- DESIGN DEVELOPMENT -->
+        <!-- PRINT AND TEXTILE DEVELOPMENT -->
+        <!-- TECHNICAL DEVELOPMENT -->
+        <!-- FINAL COLLECTION -->
+
+        <!-- PROJECT NAVIGATION -->
+
+        <div class="project-navigation">
+
+            <a href="fashion.html">
+                &#8592; Back to Fashion Design
+            </a>
+
+            <a href="index.html">
+                Return to Home &#8594;
+            </a>
+
+        </div>
+
+    </main>
+
+    <footer>
+        Victoria Lopez Vazquez — Selected Creative Practice
+    </footer>
+
+</body>
+</html>
