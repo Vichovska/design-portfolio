@@ -126,12 +126,15 @@ h1 {
     border: 1px solid var(--line);
     display: flex;
     flex-direction: column;
-    justify-content: flex-end;
-    transition: background 0.3s ease;
+    justify-content: flex-start;
+    text-decoration: none;
+    color: inherit;
+    transition: background 0.3s ease, border-color 0.3s ease;
 }
 
 .card:hover {
-    background: #EAE7E0;
+    background: #1C1C1C;
+    border-color: #555555;
 }
 
 .number {
@@ -256,8 +259,7 @@ footer {
 
         <div class="grid">
 
-            <a href="fashion.html" class="card"
-   style="display: block; text-decoration: none; color: inherit;">
+            <a href="fashion.html" class="card">
                 <span class="number">01</span>
                 <h3>Fashion Design</h3>
                 <p>Collections, textiles and material experimentation.</p>
