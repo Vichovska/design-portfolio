@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Geometric Light — Victoria Lopez Vazquez</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+    --background: #0D0D0D;
+    --text: #F5F2EB;
+    --muted: #B8B5AF;
+    --line: #333333;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--muted);
+}
+
+header {
+    border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+    max-width: 1440px;
+    margin: auto;
+    padding: 30px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 26px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+    font-size: 14px;
+}
+
+main {
+    max-width: 1440px;
+    margin: auto;
+    padding: 75px 40px;
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+h1, h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-weight: 400;
+}
+
+h1 {
+    font-size: clamp(65px, 9vw, 140px);
+    line-height: 1.05;
+    margin: 0 0 25px;
+}
+
+h2 {
+    font-size: clamp(36px, 5vw, 65px);
+    line-height: 1.15;
+    margin: 0 0 30px;
+}
+
+.subtitle {
+    font-size: 19px;
+    color: var(--muted);
+    line-height: 1.7;
+    margin-bottom: 50px;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.caption {
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: var(--muted);
+    line-height: 1.7;
+    margin-top: 14px;
+}
+
+.project-meta {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 45px 0;
+}
+
+.meta-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 12px;
+}
+
+.meta-value {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.project-section {
+    border-top: 1px solid var(--line);
+    padding: 80px 0;
+}
+
+.section-text {
+    max-width: 820px;
+    margin-bottom: 40px;
+}
+
+.section-text p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: var(--muted);
+    margin: 0 0 18px;
+}
+
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    align-items: start;
+}
+
+.image-grid img,
+.full-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.full-image {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.project-navigation {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    padding-top: 50px;
+    border-top: 1px solid var(--line);
+    font-size: 14px;
+}
+
+footer {
+    border-top: 1px solid var(--line);
+    padding: 35px 40px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.footer-inner {
+    max-width: 1360px;
+    margin: auto;
+}
+
+@media (max-width: 768px) {
+
+    .header-inner {
+        padding: 25px 20px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    main {
+        padding: 50px 20px;
+    }
+
+    .project-meta,
+    .image-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-section {
+        padding: 50px 0;
+    }
+
+    .project-navigation {
+        flex-wrap: wrap;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="header-inner">
+
+        <a href="index.html" class="logo">
+            Victoria Lopez Vazquez
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="fashion.html">Fashion Design</a>
+        </nav>
+
+    </div>
+
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<div class="eyebrow">
+    02 — Womenswear
+</div>
+
+<h1>Geometric Light</h1>
+
+<p class="subtitle">
+    Architectural abstraction, movement and inclusive design
+</p>
+
+<div class="hero-image">
+
+    <img src="assets/fashion/geometric-light/Geometric%20Light%20Collection%20Editorial.png"
+         alt="Geometric Light collection AI-assisted editorial visualisation">
+
+</div>
+
+<p class="caption">
+    Original SS18 collection — AI-assisted visualisation, 2026
+</p>
+
+<div class="project-meta">
+
+    <div>
+        <div class="meta-label">Discipline</div>
+        <div class="meta-value">Womenswear</div>
+    </div>
+
+    <div>
+        <div class="meta-label">Season</div>
+        <div class="meta-value">Spring–Summer 2018</div>
+    </div>
+
+    <div>
+        <div class="meta-label">Recognition</div>
+        <div class="meta-value">Adidas Apparel Academy — Finalist</div>
+    </div>
+
+</div>
+
+
+<!-- 01 PROJECT OVERVIEW -->
+
+<section class="project-section">
+
+    <div class="eyebrow">
+        01 — Project Overview
+    </div>
+
+    <h2>Geometry in Motion</h2>
+
+    <div class="section-text">
+
+        <p>
+            Developed for the Adidas Apparel Academy,
+            Geometric Light explores the intersection of
+            sportswear, architectural geometry and contemporary
+            womenswear.
+        </p>
+
+        <p>
+            The collection investigates how structured forms,
+            transparency, colour and material contrasts can
+            respond to the movement and diversity of the
+            female body.
+        </p>
+
+        <p>
+            Drawing inspiration from the work of Paul Klee,
+            the project translates artistic abstraction into
+            wearable silhouettes, original surface designs
+            and experimental textile combinations.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- 02 INCLUSIVE DESIGN -->
+
+<section class="project-section">
+
+    <div class="eyebrow">
+        02 — Inclusive Design
+    </div>
+
+    <h2>Beyond Standard Proportions</h2>
+
+    <div class="section-text">
+
+        <p>
+            Body diversity forms a central consideration
+            within the collection's design approach.
+            Rather than treating a single body type as
+            the starting point, the project explores
+            how geometric compositions can interact
+            with different female proportions.
+        </p>
+
+        <p>
+            Ashley Graham was identified within the original
+            competition proposal as a potential collaborator,
+            reflecting the collection's interest in body
+            representation and a more inclusive approach
+            to contemporary sportswear.
+        </p>
+
+    </div>
+
+    <div class="full-image">
+
+        <img src="assets/fashion/geometric-light/collection-02.webp"
+             alt="Original Ashley Graham proposed collaboration research board"
+             loading="lazy">
+
+        <p class="caption">
+            Original competition proposal — conceptual collaboration
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- 03 CREATIVE RESEARCH -->
+
+<section class="project-section">
+
+    <div class="eyebrow">
+        03 — Creative Research
+    </div>
+
+    <h2>Through the Lens of Paul Klee</h2>
+
+    <div class="section-text">
+
+        <p>
+            The relationship between colour, line and
+            geometric abstraction in Paul Klee's work
+            provides a foundation for the collection's
+            visual language.
+        </p>
+
+        <p>
+            Architectural references and artistic compositions
+            inform the development of garment proportions,
+            intersecting lines and contrasting surfaces,
+            creating a dialogue between structure and movement.
+        </p>
+
+    </div>
+
+    <div class="image-grid">
+
+        <div>
+
+            <img src="assets/fashion/geometric-light/collection-04.webp"
+                 alt="Original Geometric Light visual research board"
+                 loading="lazy">
+
+            <p class="caption">
+                Visual research and inspiration
+            </p>
+
+        </div>
+
+        <div>
+
+            <img src="assets/fashion/geometric-light/collection-06.webp"
+                 alt="Original Geometric Light concept development board"
+                 loading="lazy">
+
+            <p class="caption">
+                Concept development
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- 04 COLOUR AND MATERIALS -->
+
+<section class="project-section">
+
+    <div class="eyebrow">
+        04 — Colour &amp; Materials
+    </div>
+
+    <h2>Structure Meets Fluidity</h2>
+
+    <div class="section-text">
+
+        <p>
+            Material selection explores the contrast between
+            structured and fluid textiles, combining the
+            sculptural qualities of neoprene with the
+            lightness and transparency of chiffon,
+            crêpe de Chine and tulle.
+        </p>
+
+        <p>
+            Faux leather, satin and striped elastic introduce
+            additional surface contrasts and sportswear
+            references, while colour reinforces the
+            collection's geometric compositions.
+        </p>
+
+    </div>
+
+    <div class="image-grid">
+
+        <div>
+
+            <img src="assets/fashion/geometric-light/collection-10.webp"
+                 alt="Original fabric and material exploration board"
+                 loading="lazy">
+
+            <p class="caption">
+                Fabric and material exploration
+            </p>
+
+        </div>
+
+        <div>
+
+            <img src="assets/fashion/geometric-light/collection-11.webp"
+                 alt="Original Geometric Light colour palette"
+                 loading="lazy">
+
+            <p class="caption">
+                Colour palette development
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- 05 PRINT AND DESIGN DEVELOPMENT -->
+
+<section class="project-section">
+
+    <div class="eyebrow">
+        05 — Print &amp; Design Development
+    </div>
+
+    <h2>Architectural Abstraction</h2>
+
+    <div class="section-text">
+
+        <p>
+            Original architectural photography becomes
+            the starting point for surface design.
+            A photograph of a staircase is transformed
+            into an abstract geometric composition,
+            connecting spatial observation with
+            textile development.
+        </p>
+
+        <p>
+            Through repetition, manipulation and material
+            experimentation, architectural forms are
+            translated into prints and garment surfaces
+            that reinforce the collection's visual identity.
+        </p>
+
+    </div>
+
+    <div class="image-grid">
+
+        <div>
+
+            <img src="assets/fashion/geometric-light/collection-15.webp"
+                 alt="Original photographic print development"
+                 loading="lazy">
+
+            <p class="caption">
+                Original photography and print development
+            </p>
+
+        </div>
+
+        <div>
+
+            <img src="assets/fashion/geometric-light/collection-16.webp"
+                 alt="Original textile experimentation"
+                 loading="lazy">
+
+            <p class="caption">
+                Experimental textile development
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="full-image" style="margin-top: 40px;">
+
+        <img src="assets/fashion/geometric-light/collection-13.webp"
+             alt="Original silhouette and garment design development"
+             loading="lazy">
+
+        <p class="caption">
+            Silhouette and garment design exploration
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- 06 TECHNICAL DEVELOPMENT -->
+
+<section class="project-section">
+
+    <div class="eyebrow">
+        06 — Technical Development
+    </div>
+
+    <h2>From Concept to Construction</h2>
+
+    <div class="section-text">
+
+        <p>
+            Technical drawings translate the collection's
+            conceptual language into individual garments,
+            defining proportions, panel arrangements,
+            construction lines and material placement.
+        </p>
+
+        <p>
+            The technical development connects creative
+            experimentation with the practical considerations
+            of garment construction.
+        </p>
+
+    </div>
+
+    <div class="full-image">
+
+        <img src="assets/fashion/geometric-light/collection-18.webp"
+             alt="Original Geometric Light technical drawings"
+             loading="lazy">
+
+        <p class="caption">
+            Original technical design documentation
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- 07 FINAL COLLECTION -->
+
+<section class="project-section">
+
+    <div class="eyebrow">
+        07 — Final Collection
+    </div>
+
+    <h2>Geometry on the Body</h2>
+
+    <div class="section-text">
+
+        <p>
+            The final five-look collection brings together
+            geometric silhouettes, contrasting textures,
+            transparency and sportswear-inspired details.
+        </p>
+
+        <p>
+            Each look interprets the relationship between
+            architectural structure and bodily movement,
+            establishing a cohesive collection identity
+            through colour, proportion and materiality.
+        </p>
+
+    </div>
+
+    <div class="full-image">
+
+        <img src="assets/fashion/geometric-light/collection-19.webp"
+             alt="Original Geometric Light final collection concept board"
+             loading="lazy">
+
+        <p class="caption">
+            Final collection concept — SS18
+        </p>
+
+    </div>
+
+    <div class="full-image" style="margin-top: 40px;">
+
+        <img src="assets/fashion/geometric-light/collection-20.webp"
+             alt="Original Geometric Light five-look fashion illustrations"
+             loading="lazy">
+
+        <p class="caption">
+            Original five-look collection lineup — SS18
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- 08 DIGITAL REINTERPRETATION -->
+
+<section class="project-section">
+
+    <div class="eyebrow">
+        08 — Digital Reinterpretation
+    </div>
+
+    <h2>Geometric Light Reimagined</h2>
+
+    <div class="section-text">
+
+        <p>
+            In 2026, the original collection was revisited
+            through AI-assisted visualisation, exploring
+            how emerging creative technologies can support
+            the contemporary presentation of archival
+            fashion design.
+        </p>
+
+        <p>
+            The digital editorial extends the original
+            investigation into body diversity by visualising
+            the collection across different body types,
+            while drawing on the original illustrations,
+            silhouettes and material references.
+        </p>
+
+        <p>
+            The visualisation is a contemporary interpretation
+            of the original design work, rather than
+            documentation of physically realised garments.
+        </p>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img src="assets/fashion/geometric-light/Geometric%20Light%20Collection%20Editorial.png"
+             alt="Contemporary AI-assisted visualisation of Geometric Light across diverse body types"
+             loading="lazy">
+
+        <p class="caption">
+            Original design — 2018 · AI-assisted visualisation — 2026
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- NAVIGATION -->
+
+<div class="project-navigation">
+
+    <a href="fashion.html">
+        &larr; Back to Fashion Design
+    </a>
+
+    <a href="index.html">
+        Return to Home &rarr;
+    </a>
+
+</div>
+
+</main>
+
+<footer>
+
+    <div class="footer-inner">
+        Victoria Lopez Vazquez — Selected Creative Practice
+    </div>
+
+</footer>
+
+</body>
+
+</html>
