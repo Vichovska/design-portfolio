@@ -173,6 +173,39 @@
             color: var(--muted);
         }
 
+        .colourway-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.colourway-grid img {
+    width: 100%;
+    height: auto;
+    display: block;
+    grid-column: span 2;
+}
+
+.colourway-grid img:nth-child(4) {
+    grid-column: 2 / span 2;
+}
+
+.colourway-grid img:nth-child(5) {
+    grid-column: 4 / span 2;
+}
+
+@media (max-width: 768px) {
+    .colourway-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .colourway-grid img,
+    .colourway-grid img:nth-child(4),
+    .colourway-grid img:nth-child(5) {
+        grid-column: 1;
+    }
+}
         @media (max-width: 768px) {
 
             header {
@@ -559,34 +592,29 @@
 
     </div>
 
-    <div class="image-grid">
+<div class="colourway-grid">
 
-        <img src="assets/fashion/mackintosh/colourway-02.webp"
-             alt="Mackintosh colourway development board"
-             loading="lazy">
+    <img src="assets/fashion/mackintosh/colourway-02.webp"
+         alt="Mackintosh colourway development board"
+         loading="lazy">
 
-        <img src="assets/fashion/mackintosh/colourway-03.webp"
-             alt="Mackintosh alternative colour exploration"
-             loading="lazy">
+    <img src="assets/fashion/mackintosh/colourway-03.webp"
+         alt="Mackintosh alternative colour exploration"
+         loading="lazy">
 
-        <img src="assets/fashion/mackintosh/colourway-04.webp"
-             alt="Mackintosh colourway collection development"
-             loading="lazy">
+    <img src="assets/fashion/mackintosh/colourway-04.webp"
+         alt="Mackintosh colourway collection development"
+         loading="lazy">
 
-        <img src="assets/fashion/mackintosh/colourway-05.webp"
-             alt="Mackintosh alternative colour combinations"
-             loading="lazy">
+    <img src="assets/fashion/mackintosh/colourway-05.webp"
+         alt="Mackintosh alternative colour combinations"
+         loading="lazy">
 
-        <div style="grid-column: 1 / -1;">
+    <img src="assets/fashion/mackintosh/colourway-06.webp"
+         alt="Mackintosh final colourway exploration"
+         loading="lazy">
 
-            <img src="assets/fashion/mackintosh/colourway-06.webp"
-                 alt="Mackintosh colourway exploration final board"
-                 loading="lazy"
-                 style="max-width: 900px; margin: 0 auto;">
-
-        </div>
-
-    </div>
+</div>
 
     <p class="caption">
         Original Parsons colourway development exercise
@@ -633,9 +661,9 @@
         </div>
 
         <div>
-            <img src="assets/fashion/mackintosh/02-monochrome-look.webp"
-                 alt="Original Mackintosh monochrome collection look"
-                 loading="lazy">
+            <img src="assets/fashion/mackintosh/02-cape-editorial.webp"
+     alt="Original Mackintosh cape editorial photography"
+     loading="lazy">
 
             <p class="caption">
                 Original garment photography — Silhouette
